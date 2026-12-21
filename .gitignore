@@ -1,0 +1,17 @@
+node_modules
+.next
+.env*
+!.env.example
+.local-store
+*.tsbuildinfo
+.local-store.tmp
+
+.wrangler
+.dev.vars*
+wrangler.json
+
+.DS_Store
+next-env.d.ts
+*.log
+*.pem
+*.key
