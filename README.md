@@ -2,6 +2,16 @@
 
 Tienda de ropa técnica en español con Next.js, Tailwind, Three.js, Supabase Auth, PostgreSQL y Stripe Checkout. El catálogo de demostración es ficticio, los precios están en pesos colombianos (COP) y se admiten envíos a Colombia y España. El inventario es por producto y se comparte entre tallas.
 
+[**Explorar la tienda en vivo ↗**](https://alejandro-lopez-murillo-tienda.business-alejandrolopezmurillo.workers.dev/)
+
+[![Galería 3D en escritorio con la chaqueta Alpine Shell en gris glaciar](docs/images/galeria.jpg)](https://alejandro-lopez-murillo-tienda.business-alejandrolopezmurillo.workers.dev/)
+
+## La tienda en el celular
+
+| Galería 3D | Ficha de producto | Catálogo |
+| :---: | :---: | :---: |
+| ![Galería móvil con la chaqueta Summit Pro naranja](docs/images/movil.jpg) | ![Descripción, tallas y precio de Summit Pro](docs/images/producto.jpg) | ![Buscador y prendas de la colección](docs/images/catalogo.jpg) |
+
 ## Demostración local
 
 Con Node 22.13 o posterior y npm, ejecuta `npm ci` y `npm run dev`. Abre http://127.0.0.1:3000. Sin credenciales y solo en desarrollo, la tienda guarda usuarios y pedidos en el archivo privado `.local-store`. Usa datos ficticios. El carrito y los favoritos se conservan en el navegador.
